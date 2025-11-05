@@ -1,0 +1,7 @@
+{
+  "apk_url": "https://yourdomain.com/path/to/your-latest.apk",
+  "update_title": "New Version Available!",
+  "update_message": "A new update is available. Please update to enjoy the latest features and improvements.",
+  "update_size": "10 MB",
+  "version_name": "4.1.0"
+}
